@@ -467,7 +467,7 @@ jobs:
         shell: bash
         run: |
           set +e
-          mkdir -p "$E2E_ROOT/scratch" "$PWD/e2e-shots"
+          mkdir -p "$E2E_ROOT/scratch" "$PWD/e2e-shots" /tmp/opencode
           env GAME="$E2E_ROOT/exports/$MOD_ID/horizon-client" \
               CTL="$E2E_ROOT/exports/$MOD_ID/horizon-ctl" \
               CONTROL_GAME="$E2E_ROOT/exports/control/horizon-client" NO_MOD_GAME="$E2E_ROOT/exports/control/horizon-client" \
@@ -485,6 +485,7 @@ jobs:
         shell: bash
         run: |
           set +e
+          mkdir -p /tmp/opencode "$PWD/e2e-shots"
           env GAME="$E2E_ROOT/exports/$MOD_ID/horizon-client" \
               CTL="$E2E_ROOT/exports/$MOD_ID/horizon-ctl" \
               CONTROL_GAME="$E2E_ROOT/exports/control/horizon-client" NO_MOD_GAME="$E2E_ROOT/exports/control/horizon-client" \
