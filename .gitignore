@@ -1,0 +1,12 @@
+# Ephemeral CI workspace dirs (Tier G probe branch; owner Mojang hygiene
+# rule: downloaded Mojang content and screenshots stay runner-local).
+.e2e/
+.minecraft/
+.launcher-bin/
+.launcher-pinbuilt/
+.hmod-tool/
+e2e-shots/
+.sdk-cache/
+.horizon/
+target/
+*.hmod
